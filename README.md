@@ -1415,6 +1415,7 @@
 - [Goメモ-730 (context.AfterFunc)(キャンセル・タイムアウトした場合に呼び出す関数を登録)](https://devlights.hatenablog.com/entry/2026/11/25/073000)
 - [Goメモ-731 (Internals for Interns)(Goの内部挙動などについての詳しい情報が沢山)](https://devlights.hatenablog.com/entry/2026/11/26/073000)
 - [Goメモ-732 (Wails 3.0 がリリースされていた)](https://devlights.hatenablog.com/entry/2026/11/27/073000)
+- [Goメモ-733 (M-Press)(Wailsの作者が作ったライブラリ, マークダウン)](https://devlights.hatenablog.com/entry/2026/11/30/073000)
 
 ## python
 
