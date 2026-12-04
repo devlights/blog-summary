@@ -1417,6 +1417,7 @@
 - [Goメモ-732 (Wails 3.0 がリリースされていた)](https://devlights.hatenablog.com/entry/2026/11/27/073000)
 - [Goメモ-733 (M-Press)(Wailsの作者が作ったライブラリ, マークダウン)](https://devlights.hatenablog.com/entry/2026/11/30/073000)
 - [Goメモ-734 (Go proposal tracker)(次期Goのバージョンで入りそうな提案を見れる)](https://devlights.hatenablog.com/entry/2026/12/01/073000)
+- [Goメモ-735 (Laravel Go)(laravel new example-app --go)](https://devlights.hatenablog.com/entry/2026/12/04/073000)
 
 ## python
 
