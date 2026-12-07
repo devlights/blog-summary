@@ -2076,6 +2076,7 @@
 
 ## misc
 
+- [rustyfiles (ファイルマネージャ, windows, mac, 高速)](https://devlights.hatenablog.com/entry/2026/12/07/073000)
 - [Open Monoフォント](https://devlights.hatenablog.com/entry/2026/12/03/073000)
 - [Helix Monoフォント](https://devlights.hatenablog.com/entry/2026/12/02/073000)
 - [TMOG (Task Manager OG)(各OSで利用可能, 初代Windowsタスクマネージャーの開発者が新たに作った)](https://devlights.hatenablog.com/entry/2026/11/20/073000)
