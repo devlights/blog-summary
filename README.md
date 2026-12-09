@@ -1419,6 +1419,7 @@
 - [Goメモ-734 (Go proposal tracker)(次期Goのバージョンで入りそうな提案を見れる)](https://devlights.hatenablog.com/entry/2026/12/01/073000)
 - [Goメモ-735 (Laravel Go)(laravel new example-app --go)](https://devlights.hatenablog.com/entry/2026/12/04/073000)
 - [Goメモ-736 (context.AfterFuncでI/Oキャンセル処理)(os.File, os.Pipe)](https://devlights.hatenablog.com/entry/2026/12/08/073000)
+- [Goメモ-737 (Next.js 16.5でGo言語のサポートが実験的に開始)](https://devlights.hatenablog.com/entry/2026/12/09/073000)
 
 ## python
 
