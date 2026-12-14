@@ -1422,7 +1422,8 @@
 - [Goメモ-737 (Next.js 16.5でGo言語のサポートが実験的に開始)](https://devlights.hatenablog.com/entry/2026/12/09/073000)
 - [Goメモ-738 (An Overview of Go's Tooling: Version 2)](https://devlights.hatenablog.com/entry/2026/12/10/073000)
 - [Goメモ-739 (インストールせずにツールを実行)(go run package-path@version)](https://devlights.hatenablog.com/entry/2026/12/11/073000)
-
+- [Goメモ-740 (go get -toolでツールを実行)(go get -tool, go tool)](https://devlights.hatenablog.com/entry/2026/12/14/073000)
+- 
 ## python
 
 - [python-links](https://github.com/devlights/python-links)
