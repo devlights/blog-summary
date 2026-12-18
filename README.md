@@ -1424,6 +1424,9 @@
 - [Goメモ-739 (インストールせずにツールを実行)(go run package-path@version)](https://devlights.hatenablog.com/entry/2026/12/11/073000)
 - [Goメモ-740 (go get -toolでツールを実行)(go get -tool, go tool)](https://devlights.hatenablog.com/entry/2026/12/14/073000)
 - [Goメモ-741 (リンターにreviveを使う)(Fast, strict, configurable, extensible, and beautiful linter for Go)](https://devlights.hatenablog.com/entry/2026/12/15/073000)
+- [Goメモ-742 (go mod why -m)(指定パッケージがどれで利用されているかを確認)](https://devlights.hatenablog.com/entry/2026/12/16/073000)
+- [Goメモ-743 (テスト時にdebug.BuildInfoの値を利用)(go test -buildvcs)](https://devlights.hatenablog.com/entry/2026/12/17/073000)
+- [Goメモ-744 (type inferred composite literals)(推論可能な場合に型を省略)](https://devlights.hatenablog.com/entry/2026/12/18/073000)
 
 ## python
 
