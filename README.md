@@ -2739,3 +2739,4 @@
 - [WMIについての情報](https://devlights.hatenablog.com/entry/20061203/p1)
 - [STAThreadについて](https://devlights.hatenablog.com/entry/20061120/p1)
 - [マルチスレッドプログラミング](https://devlights.hatenablog.com/entry/20060906/p1)
+- [ReMynd](https://remyndai.com) - MacとAIエージェントにローカル写真記憶を提供するmacOSデスクトップアプリ。アクティブウィンドウを記録し、Mac上でローカル音声文字起こしを実行。デフォルトでお使いのコンピュータに保存されます。
