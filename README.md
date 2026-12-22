@@ -1427,6 +1427,7 @@
 - [Goメモ-742 (go mod why -m)(指定パッケージがどれで利用されているかを確認)](https://devlights.hatenablog.com/entry/2026/12/16/073000)
 - [Goメモ-743 (テスト時にdebug.BuildInfoの値を利用)(go test -buildvcs)](https://devlights.hatenablog.com/entry/2026/12/17/073000)
 - [Goメモ-744 (type inferred composite literals)(推論可能な場合に型を省略)](https://devlights.hatenablog.com/entry/2026/12/18/073000)
+- [Goメモ-745 (Go 1.28 RC1がリリース)](https://devlights.hatenablog.com/entry/2026/12/22/073000)
 
 ## python
 
@@ -2085,6 +2086,7 @@
 
 ## misc
 
+- [How PgBouncer Works](https://devlights.hatenablog.com/entry/2026/12/21/073000)
 - [rustyfiles (ファイルマネージャ, windows, mac, 高速)](https://devlights.hatenablog.com/entry/2026/12/07/073000)
 - [Open Monoフォント](https://devlights.hatenablog.com/entry/2026/12/03/073000)
 - [Helix Monoフォント](https://devlights.hatenablog.com/entry/2026/12/02/073000)
