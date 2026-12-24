@@ -457,6 +457,7 @@
 
 ## vim
 
+- [vimでプレビューウィンドウを閉じる (:pclose, :pc, Ctrl-w z)](https://devlights.hatenablog.com/entry/2026/12/24/073000)
 - [vimでROT13エンコード (おまけ機能みたいなもの)](https://devlights.hatenablog.com/entry/2026/06/25/073000)
 - [RivoLink/leaf を vim で呼び出せるようにする](https://devlights.hatenablog.com/entry/2026/06/02/073000)
 - [iamcco/markdown-preview.nvim (マークダウンをプレビュー出来るプラグイン, 連動する, vim/nvim対応)](https://devlights.hatenablog.com/entry/2026/05/20/073000)
