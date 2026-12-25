@@ -1430,6 +1430,7 @@
 - [Goメモ-744 (type inferred composite literals)(推論可能な場合に型を省略)](https://devlights.hatenablog.com/entry/2026/12/18/073000)
 - [Goメモ-745 (Go 1.28 RC1がリリース)](https://devlights.hatenablog.com/entry/2026/12/22/073000)
 - [Goメモ-746 (vim-goをオフにして起動したい) (vim, vim-go)](https://devlights.hatenablog.com/entry/2026/12/23/073000)
+- [Goメモ-747 (Go 1.28でgo vetでbufio.Scannerやsql.RowsのErrメソッドの呼び出し漏れが検出されるようになる)](https://devlights.hatenablog.com/entry/2026/12/25/073000)
 
 ## python
 
